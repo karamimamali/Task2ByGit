@@ -1,0 +1,24 @@
+From 6dba74277af79f4759629704333d7d4c859e41a4 Mon Sep 17 00:00:00 2001
+From: Karam <karamimamali@icloud.com>
+Date: Fri, 24 Apr 2026 21:23:37 +0400
+Subject: [PATCH] Modify lines 1 and 2 in firstFile.txt - commit A
+
+---
+ firstFile.txt | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/firstFile.txt b/firstFile.txt
+index 4689cc2..107521c 100644
+--- a/firstFile.txt
++++ b/firstFile.txt
+@@ -1,5 +1,5 @@
+-Line 1: Apple
+-Line 2: Banana
++Line 1: MODIFIED Apple (commit A)
++Line 2: MODIFIED Banana (commit A)
+ Line 3: Cherry
+ Line 4: Dragon fruit
+ Line 5: Elderberry
+-- 
+2.50.1 (Apple Git-155)
+
