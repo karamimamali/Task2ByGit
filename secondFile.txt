@@ -1,5 +1,5 @@
-Line 1: Red
-Line 2: Orange
+Line 1: BRIGHT RED (changed in git_1)
+Line 2: BRIGHT ORANGE (changed in git_1)
 Line 3: Yellow
 Line 4: Green
 Line 5: Blue
