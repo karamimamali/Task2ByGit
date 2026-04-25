@@ -1,2 +1,3 @@
 Line 1: I am learning git
 Line 2: Rebase is interesting
+Line 3: Cherry-pick is powerful
