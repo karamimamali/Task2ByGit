@@ -2,3 +2,4 @@ Line 1: I am learning git
 Line 2: Rebase is interesting
 Line 3: Cherry-pick is powerful
 Line 4: Stash saves the day
+Line 5: I finished the task
