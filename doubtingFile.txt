@@ -1,1 +1,2 @@
 Line 1: I am learning git
+Line 2: Rebase is interesting
