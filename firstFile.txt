@@ -2,8 +2,8 @@ Line 1: MODIFIED Apple (commit A)
 Line 2: MODIFIED Banana (commit A)
 Line 3: MODIFIED Cherry (commit B)
 Line 4: MODIFIED Dragon fruit (commit B)
-Line 5: Elderberry
-Line 6: Fig
+Line 5: FOLDER2 Elderberry
+Line 6: FOLDER2 Fig
 Line 7: Grape
 Line 8: Honeydew
 Line 9: Iguana fruit
